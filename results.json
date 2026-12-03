@@ -1,0 +1,546 @@
+{
+  "pitches": 124583,
+  "plate_appearances": 31506,
+  "postseason_pas": 3602,
+  "k_rate": 0.2364,
+  "min_support": 0.01,
+  "itemsets": {
+    "frequent": 2148,
+    "largest": 6,
+    "apriori_s": 7.83,
+    "fpgrowth_s": 0.22,
+    "identical": true
+  },
+  "rules_to_K": [
+    {
+      "if": [
+        "CU>CU",
+        "FF"
+      ],
+      "then": "K",
+      "support": 0.013,
+      "confidence": 0.405,
+      "lift": 1.71,
+      "count": 409,
+      "expected_k": 0.334,
+      "adj_lift": 1.21
+    },
+    {
+      "if": [
+        "FF",
+        "SI",
+        "SW"
+      ],
+      "then": "K",
+      "support": 0.0115,
+      "confidence": 0.399,
+      "lift": 1.69,
+      "count": 361,
+      "expected_k": 0.335,
+      "adj_lift": 1.19
+    },
+    {
+      "if": [
+        "CU>CU"
+      ],
+      "then": "K",
+      "support": 0.0189,
+      "confidence": 0.374,
+      "lift": 1.58,
+      "count": 597,
+      "expected_k": 0.316,
+      "adj_lift": 1.18
+    },
+    {
+      "if": [
+        "FF>SW"
+      ],
+      "then": "K",
+      "support": 0.019,
+      "confidence": 0.37,
+      "lift": 1.57,
+      "count": 599,
+      "expected_k": 0.318,
+      "adj_lift": 1.17
+    },
+    {
+      "if": [
+        "SW>SW"
+      ],
+      "then": "K",
+      "support": 0.0182,
+      "confidence": 0.357,
+      "lift": 1.51,
+      "count": 574,
+      "expected_k": 0.307,
+      "adj_lift": 1.16
+    },
+    {
+      "if": [
+        "FF",
+        "SW"
+      ],
+      "then": "K",
+      "support": 0.0349,
+      "confidence": 0.364,
+      "lift": 1.54,
+      "count": 1098,
+      "expected_k": 0.314,
+      "adj_lift": 1.16
+    },
+    {
+      "if": [
+        "FF>FS"
+      ],
+      "then": "K",
+      "support": 0.0135,
+      "confidence": 0.358,
+      "lift": 1.51,
+      "count": 425,
+      "expected_k": 0.315,
+      "adj_lift": 1.14
+    },
+    {
+      "if": [
+        "FF>SW",
+        "SW>FF"
+      ],
+      "then": "K",
+      "support": 0.0106,
+      "confidence": 0.382,
+      "lift": 1.61,
+      "count": 334,
+      "expected_k": 0.337,
+      "adj_lift": 1.13
+    },
+    {
+      "if": [
+        "SI>SW"
+      ],
+      "then": "K",
+      "support": 0.0147,
+      "confidence": 0.348,
+      "lift": 1.47,
+      "count": 464,
+      "expected_k": 0.309,
+      "adj_lift": 1.13
+    },
+    {
+      "if": [
+        "SW>FF"
+      ],
+      "then": "K",
+      "support": 0.0188,
+      "confidence": 0.353,
+      "lift": 1.49,
+      "count": 591,
+      "expected_k": 0.316,
+      "adj_lift": 1.12
+    },
+    {
+      "if": [
+        "SW"
+      ],
+      "then": "K",
+      "support": 0.0536,
+      "confidence": 0.309,
+      "lift": 1.31,
+      "count": 1689,
+      "expected_k": 0.281,
+      "adj_lift": 1.1
+    },
+    {
+      "if": [
+        "SL>SL"
+      ],
+      "then": "K",
+      "support": 0.0363,
+      "confidence": 0.332,
+      "lift": 1.4,
+      "count": 1145,
+      "expected_k": 0.304,
+      "adj_lift": 1.09
+    },
+    {
+      "if": [
+        "FF",
+        "FS"
+      ],
+      "then": "K",
+      "support": 0.0195,
+      "confidence": 0.339,
+      "lift": 1.44,
+      "count": 613,
+      "expected_k": 0.313,
+      "adj_lift": 1.08
+    },
+    {
+      "if": [
+        "CU",
+        "SL"
+      ],
+      "then": "K",
+      "support": 0.0206,
+      "confidence": 0.347,
+      "lift": 1.47,
+      "count": 648,
+      "expected_k": 0.321,
+      "adj_lift": 1.08
+    },
+    {
+      "if": [
+        "FF>CU"
+      ],
+      "then": "K",
+      "support": 0.029,
+      "confidence": 0.34,
+      "lift": 1.44,
+      "count": 913,
+      "expected_k": 0.315,
+      "adj_lift": 1.08
+    }
+  ],
+  "putaway_pitch": [
+    {
+      "pitch": "CU",
+      "k_rate": 0.326,
+      "expected_k": 0.253,
+      "adj_lift": 1.29,
+      "pas": 2666
+    },
+    {
+      "pitch": "FS",
+      "k_rate": 0.33,
+      "expected_k": 0.259,
+      "adj_lift": 1.28,
+      "pas": 1236
+    },
+    {
+      "pitch": "SW",
+      "k_rate": 0.32,
+      "expected_k": 0.253,
+      "adj_lift": 1.27,
+      "pas": 2305
+    },
+    {
+      "pitch": "SL",
+      "k_rate": 0.276,
+      "expected_k": 0.241,
+      "adj_lift": 1.15,
+      "pas": 4600
+    },
+    {
+      "pitch": "CH",
+      "k_rate": 0.242,
+      "expected_k": 0.242,
+      "adj_lift": 1.0,
+      "pas": 3588
+    },
+    {
+      "pitch": "FF",
+      "k_rate": 0.231,
+      "expected_k": 0.242,
+      "adj_lift": 0.95,
+      "pas": 10102
+    },
+    {
+      "pitch": "FC",
+      "k_rate": 0.162,
+      "expected_k": 0.207,
+      "adj_lift": 0.78,
+      "pas": 1975
+    },
+    {
+      "pitch": "SI",
+      "k_rate": 0.129,
+      "expected_k": 0.207,
+      "adj_lift": 0.62,
+      "pas": 5034
+    }
+  ],
+  "rules_to_HIT_lowest": [
+    {
+      "if": [
+        "CH",
+        "FF>FF"
+      ],
+      "then": "HIT",
+      "support": 0.010505935377388434,
+      "confidence": 0.162,
+      "lift": 0.76,
+      "count": 331
+    },
+    {
+      "if": [
+        "CH",
+        "FF",
+        "FF>FF"
+      ],
+      "then": "HIT",
+      "support": 0.010505935377388434,
+      "confidence": 0.162,
+      "lift": 0.76,
+      "count": 331
+    },
+    {
+      "if": [
+        "FF>FF",
+        "SL"
+      ],
+      "then": "HIT",
+      "support": 0.013775153938932267,
+      "confidence": 0.163,
+      "lift": 0.76,
+      "count": 434
+    },
+    {
+      "if": [
+        "FF",
+        "FF>FF",
+        "SL"
+      ],
+      "then": "HIT",
+      "support": 0.013775153938932267,
+      "confidence": 0.163,
+      "lift": 0.76,
+      "count": 434
+    },
+    {
+      "if": [
+        "FF",
+        "SW"
+      ],
+      "then": "HIT",
+      "support": 0.015711293087031043,
+      "confidence": 0.164,
+      "lift": 0.76,
+      "count": 495
+    }
+  ],
+  "sequences_top": [
+    {
+      "pattern": "SW > CU",
+      "len": 2,
+      "count": 209,
+      "support": 0.0066,
+      "k_rate": 0.4211,
+      "lift": 1.7809,
+      "expected_k": 0.3145,
+      "adj_lift": 1.3388
+    },
+    {
+      "pattern": "FF > SW > SW",
+      "len": 3,
+      "count": 375,
+      "support": 0.0119,
+      "k_rate": 0.4427,
+      "lift": 1.8723,
+      "expected_k": 0.3339,
+      "adj_lift": 1.3259
+    },
+    {
+      "pattern": "CU > CU > CU",
+      "len": 3,
+      "count": 269,
+      "support": 0.0085,
+      "k_rate": 0.4238,
+      "lift": 1.7925,
+      "expected_k": 0.3257,
+      "adj_lift": 1.301
+    },
+    {
+      "pattern": "FF > CU > CU",
+      "len": 3,
+      "count": 567,
+      "support": 0.018,
+      "k_rate": 0.4162,
+      "lift": 1.7605,
+      "expected_k": 0.334,
+      "adj_lift": 1.2462
+    },
+    {
+      "pattern": "SW > FF > SW",
+      "len": 3,
+      "count": 349,
+      "support": 0.0111,
+      "k_rate": 0.4212,
+      "lift": 1.7815,
+      "expected_k": 0.3385,
+      "adj_lift": 1.2442
+    },
+    {
+      "pattern": "FS > FS > FS",
+      "len": 3,
+      "count": 240,
+      "support": 0.0076,
+      "k_rate": 0.4167,
+      "lift": 1.7623,
+      "expected_k": 0.3353,
+      "adj_lift": 1.2426
+    },
+    {
+      "pattern": "CU > SW",
+      "len": 2,
+      "count": 224,
+      "support": 0.0071,
+      "k_rate": 0.3929,
+      "lift": 1.6616,
+      "expected_k": 0.3168,
+      "adj_lift": 1.2402
+    },
+    {
+      "pattern": "SI > SW > SW",
+      "len": 3,
+      "count": 354,
+      "support": 0.0112,
+      "k_rate": 0.4096,
+      "lift": 1.7324,
+      "expected_k": 0.3314,
+      "adj_lift": 1.236
+    },
+    {
+      "pattern": "SI > SL > SL",
+      "len": 3,
+      "count": 429,
+      "support": 0.0136,
+      "k_rate": 0.4033,
+      "lift": 1.7056,
+      "expected_k": 0.3291,
+      "adj_lift": 1.2253
+    },
+    {
+      "pattern": "SL > SL > SL",
+      "len": 3,
+      "count": 865,
+      "support": 0.0275,
+      "k_rate": 0.3884,
+      "lift": 1.6429,
+      "expected_k": 0.3254,
+      "adj_lift": 1.1936
+    }
+  ],
+  "sequences_bottom": [
+    {
+      "pattern": "CH > SI",
+      "len": 2,
+      "count": 914,
+      "support": 0.029,
+      "k_rate": 0.2429,
+      "lift": 1.0273,
+      "expected_k": 0.3212,
+      "adj_lift": 0.7562
+    },
+    {
+      "pattern": "FC > SI > SI",
+      "len": 3,
+      "count": 206,
+      "support": 0.0065,
+      "k_rate": 0.2427,
+      "lift": 1.0266,
+      "expected_k": 0.3312,
+      "adj_lift": 0.7328
+    },
+    {
+      "pattern": "SI > SI > SI",
+      "len": 3,
+      "count": 854,
+      "support": 0.0271,
+      "k_rate": 0.2377,
+      "lift": 1.0054,
+      "expected_k": 0.3263,
+      "adj_lift": 0.7284
+    },
+    {
+      "pattern": "CH > CH > SI",
+      "len": 3,
+      "count": 226,
+      "support": 0.0072,
+      "k_rate": 0.2434,
+      "lift": 1.0293,
+      "expected_k": 0.3389,
+      "adj_lift": 0.7182
+    },
+    {
+      "pattern": "FF > FF > SI",
+      "len": 3,
+      "count": 359,
+      "support": 0.0114,
+      "k_rate": 0.2201,
+      "lift": 0.9307,
+      "expected_k": 0.3333,
+      "adj_lift": 0.6603
+    }
+  ],
+  "exam_corner": {
+    "baskets": [
+      [
+        "FF",
+        "K",
+        "SL"
+      ],
+      [
+        "CH",
+        "FF"
+      ],
+      [
+        "FF",
+        "K",
+        "SL"
+      ],
+      [
+        "CU",
+        "K",
+        "SL"
+      ],
+      [
+        "CH",
+        "FF",
+        "SL"
+      ]
+    ],
+    "frequent_at_40pct": {
+      "CH": 2,
+      "FF": 4,
+      "K": 3,
+      "SL": 4,
+      "CH,FF": 2,
+      "FF,K": 2,
+      "FF,SL": 3,
+      "K,SL": 3,
+      "FF,K,SL": 2
+    },
+    "rule_FF_SL_to_K": [
+      {
+        "if": [
+          "SL"
+        ],
+        "then": "K",
+        "support": 0.6,
+        "confidence": 0.75,
+        "lift": 1.25,
+        "count": 3
+      },
+      {
+        "if": [
+          "FF",
+          "SL"
+        ],
+        "then": "K",
+        "support": 0.4,
+        "confidence": 0.6666666666666666,
+        "lift": 1.1111111111111112,
+        "count": 2
+      },
+      {
+        "if": [
+          "FF"
+        ],
+        "then": "K",
+        "support": 0.4,
+        "confidence": 0.5,
+        "lift": 0.8333333333333334,
+        "count": 2
+      }
+    ]
+  }
+}
